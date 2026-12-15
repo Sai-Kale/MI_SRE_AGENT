@@ -2,6 +2,22 @@
 
 Welcome to the Breezewood Hotels SRE role-based lab. This is your **participant starter repository**. Follow the SRE HTML Implementation Guide in order to build four read-only LangChain agents, an evidence-validating Judge, a bounded adaptive loop and a consolidated report.
 
+## Branches
+| Branch | Purpose |
+|---|---|
+| `dev` | Active lab work — commit your build steps here. |
+| `initial-repo-state` | Frozen **starter snapshot** (participant repo as shipped). Use this to restart the lab without re-cloning. |
+
+To start over from the starter snapshot:
+
+```bash
+git fetch origin
+git checkout -b my-restart origin/initial-repo-state
+# or reset dev (destructive): git checkout dev && git reset --hard origin/initial-repo-state
+```
+
+Do not commit lab exercises on `initial-repo-state`; keep that branch unchanged on the remote.
+
 ## Prerequisites
 - Python 3.11 or later, Cursor Agent, Git, GitHub CLI.
 - xAI Grok 4.6 API key (`XAI_API_KEY`), provisioned through your approved training process.
